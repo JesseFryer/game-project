@@ -1,1 +1,0 @@
-/usr/bin/cc -g -D_DEBUG -Wl,--dependency-file=CMakeFiles/testbed.dir/link.d CMakeFiles/testbed.dir/src/main.c.o -o testbed  ../../common/libcommon.a ../../third-party/glfw/src/libglfw3.a /usr/lib/x86_64-linux-gnu/librt.a -lm -ldl ../../third-party/glad/libglad.a

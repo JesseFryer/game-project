@@ -1,2 +1,0 @@
-/usr/bin/ar qc libcommon.a CMakeFiles/common.dir/src/Window.c.o CMakeFiles/common.dir/src/memory/PoolAllocator.c.o
-/usr/bin/ranlib libcommon.a
