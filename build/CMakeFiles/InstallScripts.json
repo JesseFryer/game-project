@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jesse-fryer/dev/game-project/build/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/third-party/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/third-party/glad/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/third-party/glfw/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/third-party/glfw/src/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/third-party/glfw/docs/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/common/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/apps/cmake_install.cmake",
+		"/home/jesse-fryer/dev/game-project/build/apps/testbed/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
